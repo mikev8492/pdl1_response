@@ -1,0 +1,9 @@
+# pip alternative to environment.yml (Python 3.11).
+# python3.11 -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt
+numpy>=1.26
+pandas>=2.1
+scikit-learn>=1.4
+matplotlib>=3.8
+seaborn>=0.13
+jupyterlab>=4.0
+ipykernel>=6.29

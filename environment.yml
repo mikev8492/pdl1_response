@@ -1,0 +1,16 @@
+# Conda environment for the PD-L1 response prediction project.
+# Create:   conda env create -f environment.yml
+# Activate: conda activate pdl1
+# Update:   conda env update -f environment.yml --prune
+name: pdl1
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy>=1.26
+  - pandas>=2.1
+  - scikit-learn>=1.4
+  - matplotlib>=3.8
+  - seaborn>=0.13
+  - jupyterlab>=4.0
+  - ipykernel>=6.29

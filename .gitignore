@@ -1,4 +1,6 @@
-data/
+# Ignore downloaded data, but keep the script that fetches it
+data/*
+!data/imvigor210_download.R
 results/
 __pycache__/
 *.pyc
