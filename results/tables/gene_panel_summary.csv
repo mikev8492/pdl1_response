@@ -1,0 +1,9 @@
+﻿gene_set,theme,genes_in_set,matched_in_IMvigor210
+HALLMARK_INTERFERON_GAMMA_RESPONSE,Interferon signaling and antigen presentation,200,200
+HALLMARK_INTERFERON_ALPHA_RESPONSE,Interferon signaling,97,97
+HALLMARK_INFLAMMATORY_RESPONSE,Inflammatory response,200,200
+HALLMARK_ALLOGRAFT_REJECTION,"Adaptive immune activation (T-cell, cytotoxic)",200,200
+HALLMARK_IL6_JAK_STAT3_SIGNALING,IL6-JAK-STAT3 signaling,87,87
+HALLMARK_TGF_BETA_SIGNALING,"TGF-beta signaling (immunosuppression, T-cell exclusion)",54,54
+Total (with duplicates),,838,
+Union after deduplication,,611,611

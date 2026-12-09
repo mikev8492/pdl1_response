@@ -1,0 +1,5 @@
+﻿model,strategy,C,max_depth,min_samples_leaf,n_estimators,alpha,hidden_layer_sizes
+Majority baseline,most_frequent,,,,,,
+Logistic regression,,100.0,,,,,
+Random forest,,,5.0,1.0,500.0,,
+MLP,,,,,,0.01,"(8,)"

@@ -1,0 +1,5 @@
+﻿,threshold,OOF balanced accuracy,OOF AP
+Majority baseline,0.5,0.5,0.227
+Logistic regression,0.149,0.631,0.429
+Random forest,0.405,0.639,0.435
+MLP,0.025,0.658,0.479

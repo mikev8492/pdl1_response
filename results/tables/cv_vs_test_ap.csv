@@ -1,0 +1,5 @@
+﻿model,CV AP (mean ± SD),Test AP,Test AP 95% CI
+Majority baseline,0.227 ± 0.008,0.233,0.13–0.35
+Logistic regression,0.466 ± 0.071,0.312,0.17–0.58
+Random forest,0.468 ± 0.122,0.428,0.23–0.68
+MLP,0.486 ± 0.132,0.383,0.20–0.66

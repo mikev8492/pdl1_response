@@ -1,0 +1,6 @@
+{
+  "preferred_model": "Logistic regression",
+  "rule": "one-SE on CV average precision",
+  "cv_ap_mean": 0.46560532247808395,
+  "decided_before_test_evaluation": true
+}
